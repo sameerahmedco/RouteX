@@ -1,0 +1,6 @@
+LIBRARY SHELL32.dll
+EXPORTS
+ShellExecuteW
+Shell_NotifyIconW
+
+SHGetFolderPathW

@@ -1,0 +1,3 @@
+LIBRARY DWMAPI.dll
+EXPORTS
+DwmSetWindowAttribute

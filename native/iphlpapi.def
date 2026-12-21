@@ -1,0 +1,4 @@
+LIBRARY IPHLPAPI.dll
+EXPORTS
+GetIfTable2
+FreeMibTable

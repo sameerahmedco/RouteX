@@ -1,0 +1,13 @@
+LIBRARY MSVCRT.dll
+EXPORTS
+sprintf
+strcmp
+strncmp
+strlen
+strtod
+atoi
+memcpy
+memset
+strstr
+memmove
+memcmp
